@@ -1,0 +1,19 @@
+{
+  "version": "0.2.16",
+  "notes": "",
+  "pub_date": "2026-12-11T13:23:29.297Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QktzUklRTXRHQ2trenVxN1h0VEtnbXhiZWtwc1FzdkFudFFpRUgvR1EzS3YxNWZnQ1czOVBtYUF4ekx0V3J6M3FPQ0hNb1BUV2EydmN4QlI4RjRPb1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1MzA2CWZpbGU6WkNvbm5lY3RfMC4yLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTYKWHZuckdjS3p1dE84NElKMGgwdVhlMW1aZHNrNFI4ZlN3RXNDOHVWdEdIang3YWxZTWxCeXR0dTgvem5EZTdXdlRJL2hhUFRjQ1NXT25Na3lqc1JYQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/zconnect_0.2.16_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QkR2Y3FMRkh2QUNkRTZPTDI1bkZBSXBTNWwza1RpL1JHUmlmNkorSHRiWTBzMk16U3NtK1kya2tVcEJNY08zSzlTRDVYc0wyUENtVE1sc1AwMkxHTndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1Mzg3CWZpbGU6WkNvbm5lY3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4xNgpkT21GVzFFYWhsWFVsbGFIZ3orcmpwNWdGcjJKUlFwb1JIYzU0Ujc3WEcwVHlwbGtoeEZRakNTc1Y2ajJ3M2lLN3V1WXpUcFJwUVVOaXdmVCtDV2FBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/zconnect_0.2.16_macos-universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QkR2Y3FMRkh2QUNkRTZPTDI1bkZBSXBTNWwza1RpL1JHUmlmNkorSHRiWTBzMk16U3NtK1kya2tVcEJNY08zSzlTRDVYc0wyUENtVE1sc1AwMkxHTndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1Mzg3CWZpbGU6WkNvbm5lY3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4xNgpkT21GVzFFYWhsWFVsbGFIZ3orcmpwNWdGcjJKUlFwb1JIYzU0Ujc3WEcwVHlwbGtoeEZRakNTc1Y2ajJ3M2lLN3V1WXpUcFJwUVVOaXdmVCtDV2FBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/zconnect_0.2.16_macos-universal.app.tar.gz"
+    }
+  }
+}
