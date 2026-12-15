@@ -1,23 +1,27 @@
 {
-  "version": "0.3.1-beta.1",
+  "version": "0.3.1",
   "notes": "",
-  "pub_date": "2026-12-15T11:32:48.652Z",
+  "pub_date": "2026-12-15T14:35:55.382Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QksvY0ZaNnlTWW5wWlRMVzg1a3hnMjFWTUtwcUlJaVZSenlJVXJOZ1NHdDZzT2NvTTJsZU4wUndXRlh6a0QvSGtQb2s4MlVWcnZBbUdqK29vcXZ6WkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0MzUzCWZpbGU6emNvbm5lY3RfMC4zLjEtYmV0YS4xX3g2NC1zZXR1cC5leGUKbFdxUlk3S3hENTRqZjNvNjgrSnB1UDBzN0VzVXIwM0F2c0N5NjhaSmRucnQ4UlBqeDFqUUhlaVlRVU5uZmd4NXNab29sY3owK29ad0dDM01lazY2RHc9PQo=",
-      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1-beta.1/zconnect_0.3.1-beta.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1Qk5NN25mdjlUSW91ellrM0FEak9uTkhCdHRTQjhOT3JnT04yOWgwT1NCcUhMODFYdWNFT1M0NEEySVV1cEs5dHhyY3RPMDdZNmE3WmZSLzREc0lodnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1MzExCWZpbGU6emNvbm5lY3RfMC4zLjFfeDY0LXNldHVwLmV4ZQo4VThldisrRmtVTnUrdXpId2NsT09xMjZoUU5qMFdMbHh1NzB2bklOOWpFbXh2SzdHa2h3TVJ6L1d5alBDN2ZTV0Z5Z1c0ZUxRdFhVR0pTam0xcWZEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1/zconnect_0.3.1_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QlBOd05DM0tQaS9HLzBkYnFablVXL2c1VVUvcDRtTHRkUGVWcUZ6QWJ1WlpSMHk4N1B4ZmZJcks3amF6TE9pYlVhS2N4Mk9CVEMyVVNBZFpFSkZVM0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0MzUzCWZpbGU6emNvbm5lY3RfMC4zLjEtYmV0YS4xX21hY29zLXVuaXZlcnNhbC5hcHAudGFyLmd6Cks2UXk2M0ZEUHlXbmJPUGZaSmdrYXpuN0RPdVNIR2U1c0lDM05uQlZzcXlra2JXMWJaeTdFNEJVSkJyc0Racll1SS9OdXF0NVFlcHZQUks4Mk5SdENnPT0K",
-      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1-beta.1/zconnect_0.3.1-beta.1_macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QkRSMFVGQU12QWE3NmIxRHlvUmRkSVZHeEIyQ0h3ZWY4R0ZPdGxDak1uS1g5UjUrMkw3cGNCVFJ5SE1IbTZWM1BwVGZJQ0lURVk2bDlvMVBWZkZtM3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1MzEyCWZpbGU6emNvbm5lY3RfMC4zLjFfbWFjb3MtdW5pdmVyc2FsLmFwcC50YXIuZ3oKdFZVWFNDWGVuU2MzaDE1MSthOGllZXgrNHVwNmhBQ256dG8vUTRXS0Iwc2cvM1RmWEg5Q3M0cjI1UHg5OVRqSmxrVHZzMHUrL1V5ZCs2azU5ZGtaQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1/zconnect_0.3.1_macos-universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QlBOd05DM0tQaS9HLzBkYnFablVXL2c1VVUvcDRtTHRkUGVWcUZ6QWJ1WlpSMHk4N1B4ZmZJcks3amF6TE9pYlVhS2N4Mk9CVEMyVVNBZFpFSkZVM0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0MzUzCWZpbGU6emNvbm5lY3RfMC4zLjEtYmV0YS4xX21hY29zLXVuaXZlcnNhbC5hcHAudGFyLmd6Cks2UXk2M0ZEUHlXbmJPUGZaSmdrYXpuN0RPdVNIR2U1c0lDM05uQlZzcXlra2JXMWJaeTdFNEJVSkJyc0Racll1SS9OdXF0NVFlcHZQUks4Mk5SdENnPT0K",
-      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1-beta.1/zconnect_0.3.1-beta.1_macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QkRSMFVGQU12QWE3NmIxRHlvUmRkSVZHeEIyQ0h3ZWY4R0ZPdGxDak1uS1g5UjUrMkw3cGNCVFJ5SE1IbTZWM1BwVGZJQ0lURVk2bDlvMVBWZkZtM3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1MzEyCWZpbGU6emNvbm5lY3RfMC4zLjFfbWFjb3MtdW5pdmVyc2FsLmFwcC50YXIuZ3oKdFZVWFNDWGVuU2MzaDE1MSthOGllZXgrNHVwNmhBQ256dG8vUTRXS0Iwc2cvM1RmWEg5Q3M0cjI1UHg5OVRqSmxrVHZzMHUrL1V5ZCs2azU5ZGtaQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1/zconnect_0.3.1_macos-universal.app.tar.gz"
+    },
+    "windows-x86_64-service": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1Qk9yNlhRS3VuUUNMb2FkWGxlSERFTU9WRmRaVU9XSGhZU3NxK2RialZxK1pqZGhtWjRMOFJNRy9ENGhYTU1QYVBoeEY3RTdnOGc2cEVJR0lUYTR4Y1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1MzExCWZpbGU6emNvbm5lY3RfMC4zLjFfeDY0LXNlcnZpY2Utc2V0dXAuZXhlClRRSHdPMmlPdWhxb3gwditPZjBPYnBFcW9pLzFaV1pTRmxVNUJOWmZwY09zY25pSnlGYjhYRjJIR0E5ZEY0U0xWOS9BbGdkYXpkSG90YjBmaEFhWEN3PT0K",
+      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1/zconnect_0.3.1_x64-service-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1QkN3VW1GWTJqSGRvYWNCY2NFaTIwcG4yNkJDbFZnbGNzVE16ZXRXdEdBcjZIUzhmVnhQOCttc3BkZ1ZKME4xK0hOTlMwYUw3SXNPaDltTlRGbjNmckFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0MzUzCWZpbGU6emNvbm5lY3RfMC4zLjEtYmV0YS4xX2FtZDY0LkFwcEltYWdlCncyYWpxNUZFMlIvS3UyMmdCWmVzK1ZiZTRoSU9Tdk9kdTFuYXIxWGNhQk1ENmswUFZjcmxoLzBleGN3dTB2Rkd5cUJCT0U0dVU2NlhDNzZlY0ZkL0N3PT0K",
-      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1-beta.1/zconnect_0.3.1-beta.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRamF3UUpHSnN1Qkl3ajcxQXpJT25jaEZYbEJmN0lYdFlrN2ZQaHBoZzc0VlNnMHFwcFExV1BRaTg2Q0NQL0lkeVo2V21kZzV2c1ZPeW4xVW1qNWFJZVIrTW45cmNwZmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1MzEyCWZpbGU6emNvbm5lY3RfMC4zLjFfYW1kNjQuQXBwSW1hZ2UKZWtPcmx3WW1DNTFKbWczTFliZmJtajdOS2FsbEFScGY0MjZ6cWxrYkxUOFNad3l0T2xGUDhTUVp1KzNtbEpBZFVjTTlrbXdTbGF3ZC9mTDl4OEdBQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/salatieeel/remote-support-releases/main/versions/0.3.1/zconnect_0.3.1_amd64.AppImage"
     }
   }
 }
